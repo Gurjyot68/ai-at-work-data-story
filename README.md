@@ -4,7 +4,7 @@ Is AI helping Canadian businesses? This nine-slide data story follows Maya, a ma
 
 ![AI at Work preview](images/ai-at-work-preview.png)
 
-[Read the story](https://aiforbuisnesses.my.canva.site/aiatwork) · [Download the PDF](ai-at-work.pdf)
+[Read the story](https://canva.link/8ljpdvhcu3xavtw) · [Download the PDF](ai-at-work.pdf)
 
 ## What I found
 The share of Canadian businesses using AI went from 6.1% in Q2 2024 to 19.2% in Q2 2026. The story looks at who uses AI, which industries lead, and what that means for a team like Maya's.
